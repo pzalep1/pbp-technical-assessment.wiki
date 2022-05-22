@@ -6,7 +6,7 @@ The backend tasks will have you create the Quests module for this application.
 
 ### Criteria
 
-You will be assessed on how clean and documented your code is for the tasks you decide to attempt. I have provided an API contract for the various routes I would like you to write the logic for. All of these routes have been scaffolded in [app.controller.ts](src/app.controller.ts) for you and database interactions can be found in the [database.service.ts](src/database/database.service.ts).
+You will be assessed on how clean and documented your code is for the tasks you decide to attempt. I have provided an API contract for the various routes I would like you to write the logic for. All of these routes have been scaffolded in [app.controller.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/app.controller.ts) for you and database interactions can be found in the [database.service.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/database/database.service.ts).
 
 Remember, it's ok if you don't complete everything associated with each task, I want to see an attempt so I can see how you code.
 
