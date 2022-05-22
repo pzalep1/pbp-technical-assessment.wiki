@@ -35,8 +35,7 @@ Body (in JSON format)
 {
     "name": "John Doe",
     "major": "Computer Science",
-    "department": "Computer and Information Sciences",
-    "birthday": "Sat Apr 3 2001"
+    "department": "Computer and Information Sciences"
 }
 ```
 
@@ -84,7 +83,6 @@ DELETE http://localhost:3001/students/:id
 | name | string | Jane Doe |
 | major | string | Computer Science |
 | department | string | Computer and Information Sciences |
-| birthday | string | Sat May 21 2021 |
 
 ## Existing Routes 
 Below is the route that has been written for you already.
