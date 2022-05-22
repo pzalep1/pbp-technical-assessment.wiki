@@ -6,9 +6,9 @@ The backend tasks will have you create the Quests module for this application.
 
 ### Criteria
 
-You will be assessed on how clean and documented your code is for the tasks you decide to attempt. 
+You will be assessed on how clean and documented your code is for the tasks you decide to attempt. I have provided an API contract for the various routes I would like you to write the logic for. All of these routes have been scaffolded in [app.controller.ts](src/app.controller.ts) for you and database interactions can be found in the [database.service.ts](src/database/database.service.ts).
 
-Remember, it's ok if you don't complete everything associated with each task, we want to see an attempt so we can see how you code.
+Remember, it's ok if you don't complete everything associated with each task, I want to see an attempt so I can see how you code.
 
 ### Task 1 - Getting a Student by ID
 
