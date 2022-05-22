@@ -2,9 +2,7 @@ Welcome to the pbp-technical-assessment wiki! Outlined below are the tasks I wou
 
 ## Tasks
 
-The backend tasks will have you create the Quests module for this application.  The Heroes module has already been provided, you can see those routes at [Existing Routes](#existing-routes).  Where you should define your quest routes are located at [this router](src/modules/quest-module/router.js), this router is already hooked up in [app.js](src/app.js).  Feel free to use the Heroes module as a example to get the hang of express but we want to see how you code and how you would organize/make things more efficient.
-
-See the root level [README](../README.md) for the database schema.
+The backend tasks will have you create the Quests module for this application.
 
 ### Criteria
 
@@ -80,6 +78,13 @@ DELETE http://localhost:3001/students/:id
 | 204 | The student was deleted |
 | 404 | The student to delete was not found |
 
+## Database Schema
+| Attribute | Type | Example |
+| --- | --- | --- |
+| name | string | Jane Doe |
+| major | string | Computer Science |
+| department | string | Computer and Information Sciences |
+| birthday | string | Sat May 21 2021 |
 
 ## Existing Routes 
 Below is the route that has been written for you already.
