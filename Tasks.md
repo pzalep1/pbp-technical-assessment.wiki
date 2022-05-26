@@ -2,7 +2,7 @@ Welcome to the pbp-technical-assessment wiki! Outlined below are the tasks I wou
 
 ## Tasks
 
-The tasks will have you write the logic for the routes outlined below. I have provided an API contract for the various routes I would like you to write the logic for. All of these routes have been scaffolded in [app.controller.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/app.controller.ts) for you and database interactions can be found in the [database.service.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/database/database.service.ts). You can take any approach you would like and feel free to rewrite anything in this repository!
+I have provided an API contract for the various routes I would like you to write the logic for. All of these routes have been scaffolded in [app.controller.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/app.controller.ts) for you and database interactions can be found in the [database.service.ts](https://github.com/pzalep1/pbp-technical-assessment/tree/main/src/database/database.service.ts). You can take any approach you would like and feel free to rewrite anything in this repository! Also feel free to write tests if that is something that you would like to attempt. 
 
 ### Criteria
 
